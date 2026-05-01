@@ -111,3 +111,7 @@ VITE_API_URL=https://api.votre-domaine.com
 ---
 
 **En cas d'urgence électrique réelle : appelez le 18 (Pompiers) ou le 15 (SAMU)**
+
+
+
+<!-- Anthropic API Key 1b66e6216431159d12c1e5c3bd67e13764ad0b95 -->
