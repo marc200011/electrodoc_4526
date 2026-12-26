@@ -14,7 +14,7 @@ export async function sendChat(messages) {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
-      'x-api-key': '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',
+      'x-api-key': import.meta.env.VITE_ANTHROPIC_API_KEY,
       'anthropic-version': '2023-06-01',
       'anthropic-dangerous-direct-browser-access': 'true'
     },
