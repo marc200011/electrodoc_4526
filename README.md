@@ -71,3 +71,4 @@ Never commit your API key. Keep it in the untracked .env file on the server.
 - CORS restricted to the allowed origin
 - Message sanitisation: 20 messages maximum, 2000 characters each
 - API key kept server-side, never exposed in the client in production
+- Local frontend development reads the key from VITE_ANTHROPIC_API_KEY in an untracked .env file; never commit real keys
